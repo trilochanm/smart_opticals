@@ -1,0 +1,1 @@
+import type {MetadataRoute} from "next";import {pages} from "./content";export default function sitemap():MetadataRoute.Sitemap{return [{url:"https://www.smartopticals.ca",lastModified:new Date()},...Object.keys(pages).map(slug=>({url:`https://www.smartopticals.ca/${slug}/`,lastModified:new Date()}))]}
