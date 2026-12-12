@@ -247,14 +247,11 @@ for (const [slug, visual] of Object.entries(pageVisuals)) if (pages[slug]) Objec
 pages["prescription-eyewear-mississauga"] = pages["prescription-eyewear"];
 pages["prescription-eyewear-mississauga"].seo = {title:"Prescription Eyewear Mississauga | Smart Opticals",description:"Find prescription glasses and quality frames for men, women and kids at Smart Opticals in Mississauga."};
 pages["gallery"].gallery = [
-  {src:media+"2025/05/3-3.jpg",alt:"Eyewear collection at Smart Opticals"},
-  {src:media+"2025/05/2-5.jpg",alt:"Designer glasses at Smart Opticals"},
-  {src:media+"2025/05/3-7.jpg",alt:"Sunglasses collection"},
-  {src:media+"2026/03/gucci-poster.jpg",alt:"Designer eyewear display"},
-  {src:media+"2025/04/About-Us-pg.png",alt:"Smart Opticals eye care team"},
-  {src:media+"2025/04/ourTeam_EYEGLASSES1671482781.png",alt:"Eyeglasses collection"},
-  {src:media+"2025/04/ourTeam_SUNGLASSES1671482761.png",alt:"Sunglasses"},
-  {src:media+"2025/04/ourTeam_CONTACT_LENSES1671482740.png",alt:"Contact lenses"}
+  {src:media+"2025/04/IMG_1154-1024x768-1.jpg",alt:"Smart Opticals store"},
+  {src:media+"2025/04/IMG_1158-1024x768-1.jpg",alt:"Eyewear displays at Smart Opticals"},
+  {src:media+"2025/04/IMG_1156-1024x768-1.jpg",alt:"Smart Opticals optical frames"},
+  {src:media+"2025/04/IMG_1155-1024x768-1.jpg",alt:"Inside Smart Opticals"},
+  {src:media+"2025/04/IMG_1157-768x1024-1.jpg",alt:"Smart Opticals showroom"}
 ];
 pages["eyewear"].faq = [
   {q:"What types of eyewear do you offer?",a:"Our collection includes prescription eyeglasses, prescription and non-prescription sunglasses, blue light glasses, safety eyewear, reading glasses, kids’ glasses and designer frames."},

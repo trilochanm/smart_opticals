@@ -156,7 +156,7 @@ h1,h2,h3,h4,p,a,button{letter-spacing:normal}
 .inner-feature p{max-width:620px}
 .text-link{display:inline-flex;gap:10px;color:#c52d91;font-weight:700;text-decoration:none}
 .inner-sections{max-width:900px;margin:58px auto 0}
-.inner-sections article{display:grid;grid-template-columns:38px 1fr;gap:17px;border-bottom:1px solid #e3e4e6;padding:0 0 25px;margin:0 0 28px}
+.inner-sections article{display:grid;grid-template-columns:1fr;gap:17px;border-bottom:1px solid #e3e4e6;padding:0 0 25px;margin:0 0 28px}
 .inner-sections article>span{font:600 12px/1.5 Roboto,Arial,sans-serif;color:#c52d91;padding-top:5px}
 .inner-sections article h2{font:600 27px/1.25 Roboto,Arial,sans-serif;color:#20283a;margin:0 0 12px}
 .inner-sections article p{margin:0;max-width:840px}
@@ -211,4 +211,121 @@ h1,h2,h3,h4,p,a,button{letter-spacing:normal}
  .inner-hero h1{font-size:clamp(54px,5.2vw,64px);line-height:1.08}
  .inner-hero-copy{padding-top:58px;padding-bottom:64px;transform:translateY(20px)}
  .inner-lead>p,.inner-sections article p,.inner-feature p{font-size:18px;line-height:1.55}
+}
+@media(min-width:768px) and (max-width:1024px){
+ .topline{height:26px;min-height:26px;padding:4px 5px;font-size:8px;line-height:1.2}
+ .topline>a{display:flex;width:auto;max-width:none;flex:1 1 auto;white-space:nowrap}
+ .topline>span{gap:8px;white-space:nowrap;font-size:8px}
+ .topline>span>a{padding:3px 8px;border-radius:12px}
+ .header{height:55px;padding:3px 5px;gap:8px}
+ .header .brand{flex:0 0 90px}
+ .header .brand img{width:90px}
+ .mobile-menu{display:none}
+ .header .nav{display:flex;flex:1 1 auto;width:auto;max-width:none;min-width:0;margin-left:0;gap:8px;justify-content:space-between;flex-wrap:nowrap}
+ .header .nav-item{min-width:0}
+ .header .nav-item>a,.header .nav-parent>a{font:600 9px/1.2 Roboto,Arial,sans-serif}
+ .header .nav-item:last-child{flex:0 0 auto}
+ .header-call{display:flex;flex:0 0 64px;min-width:64px;height:24px;flex-direction:row;gap:3px;padding:4px;font-size:8px}
+ .hero{height:clamp(340px,44.3vw,454px)}
+ .hero-copy{top:26%;width:55%;padding:16px}
+ .hero-copy h1{font-size:clamp(18px,2.4vw,25px);line-height:1.2;margin-bottom:12px}
+ .hero-copy>p{font-size:clamp(11px,1.3vw,13px);line-height:1.45}
+ .hero-copy .button{font-size:10px;padding:8px 14px}
+ .products.section{padding:38px 5.5% 40px}
+ .products h2,.review-section>h2,.leading>h2,.brands>h2,.insurance>h2{font-size:25px;margin-bottom:12px}
+ .product-intro{font-size:12px;margin-bottom:25px}
+ .product-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+ .product-card{border-radius:24px}
+ .product-photo{height:92px;padding:10px}
+ .product-card h3{font-size:12px;margin:6px 4px 11px}
+ .care{padding:40px 20% 45px}
+ .care-copy h2{font-size:25px;margin:0 0 12px}
+ .care-copy>p{font-size:11px;line-height:1.5;margin:0 0 12px}
+ .call-line{font-size:10px}
+ .review-section{padding:35px 7% 38px}
+ .review-section>h2{margin-bottom:22px}
+ .review-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+ .review{flex:initial;min-height:118px;padding:8px;border-radius:8px}
+ .review-person{gap:5px;font-size:8px}
+ .review-person>img:first-child{width:24px;height:24px}
+ .review-person b{font-size:8px}
+ .review-person small{font-size:7px}
+ .google-icon{width:14px;height:14px}
+ .stars{font-size:11px;margin:5px 0}
+ .review p{font-size:8px;line-height:1.4;margin-bottom:4px}
+ .review-controls{right:6%;top:54%}
+ .review-controls button{width:20px;height:20px}
+ .leading{padding:40px 5% 50px}
+ .leading>h2{margin-bottom:28px}
+ .leading-grid{gap:8px}
+ .leading-grid article{min-height:180px;padding:24px 15px 20px;border-radius:12px}
+ .leading-grid img{width:42px;height:42px}
+ .leading-grid h3{font-size:12px;margin:12px 0}
+ .leading-grid p{font-size:10px;line-height:1.45}
+ .brands{padding:38px 5% 50px}
+ .brands>h2{margin-bottom:24px}
+ .brand-grid{gap:8px 18px;margin-bottom:28px}
+ .brand-grid img{max-width:105px;height:42px}
+ .designer-button{font-size:12px;padding:9px 16px}
+ .insurance{padding:32px 7% 40px}
+ .insurance>h2{font-size:25px}
+ .insurance>p{font-size:11px;margin:0 auto 20px}
+ .insurance .insurer-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 50px}
+ .insurer-list img{max-width:140px;height:48px}
+ .insurer-list b{font-size:22px}
+ .closing{padding:20px 8%;font-size:11px}
+ footer{padding:25px 5% 0}
+ .footer-top{grid-template-columns:.8fr 1.2fr 1fr 1.2fr;gap:14px;padding-bottom:47px}
+ .footer-top h3{font-size:11px;margin-bottom:10px}
+ .footer-top a{font-size:9px;margin-bottom:5px}
+ .footer-top table{font-size:8px}
+ .footer-top td{padding:8px 4px}
+ .footer-bottom{font-size:8px;padding:12px 0}
+}
+@media(max-width:767px){.inner-sections article{grid-template-columns:1fr}}
+@media(min-width:768px) and (max-width:1024px){
+ .header .mobile-menu{display:none}
+ .header .nav{position:static;top:auto;right:auto;left:auto;z-index:auto;display:flex;flex-direction:row;align-items:center;padding:0;background:transparent;box-shadow:none}
+ .header .nav-item{display:block;border:0}
+ .header .nav-item>a,.header .nav-parent>a{font-size:clamp(7px,1.15vw,9px);white-space:nowrap}
+ .header .nav-parent{padding:0;gap:0}
+ .header .nav-toggle{padding:0}
+ .header .nav-toggle svg{width:9px;height:9px}
+ .inner-hero{min-height:200px}
+ .inner-hero-copy{padding:24px 0}
+ .inner-hero .eyebrow{font-size:12px;margin-bottom:12px}
+ .inner-hero h1{font-size:clamp(28px,4.2vw,34px);line-height:1.1;margin-bottom:0}
+ .inner-body{padding:35px 8.5vw 25px}
+ .inner-intro-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4%}
+ .inner-lead h2{font-size:24px;line-height:1.2}
+ .inner-lead>p,.inner-sections article p{font-size:10px;line-height:1.5}
+ .eye-exam-why{margin-top:16px}
+ .inner-lead .eye-exam-why h2{font-size:13px;margin-bottom:8px}
+ .inner-lead .eye-exam-why p{font-size:10px;line-height:1.5;margin:0 0 8px}
+ .eye-exam-conditions{max-width:none;margin:25px auto 0;padding-left:14px;gap:5px 20px;font-size:10px;line-height:1.45}
+ .appointment-card{padding:0;background:transparent;border:0;box-shadow:none}
+ .appointment-card h2{font-size:13px;text-align:center;margin:0 0 8px}
+ .appointment-card form{gap:7px}
+ .appointment-card label{gap:3px;font-size:8px}
+ .appointment-card input,.appointment-card select,.appointment-card textarea{min-height:21px;padding:4px 5px;font-size:8px}
+ .appointment-card textarea{min-height:58px}
+ .appointment-card .button{font-size:9px;padding:6px 12px}
+ .inner-sections{max-width:none;margin:10px calc(-8.5vw) 0;padding:10px 8.5vw 130px;background:linear-gradient(180deg,transparent 144px,#f4f4f4 144px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 20px}
+ .inner-sections article{margin:0;padding:0;border:0}
+ .inner-sections article h2{font-size:13px;line-height:1.25;margin:0 0 6px}
+ .inner-sections article p{font-size:9px;line-height:1.4;margin:0 0 6px}
+ .inner-sections article ul{gap:3px 16px;margin:6px 0 0;font-size:9px;line-height:1.4}
+ .inner-eye-exams-doctor .inner-sections article:first-child,.inner-eye-exams-doctor .inner-sections article:nth-child(n+4){grid-column:1/-1}
+ .inner-faq{display:block;padding:30px 8.5vw 38px;text-align:center}
+ .inner-faq h2{font-size:14px;margin-bottom:20px}
+ .inner-faq-list details{margin-bottom:3px;background:#f6f7f8;border:0}
+ .inner-faq-list summary{padding:9px 10px;text-align:left;font-size:8px;line-height:1.35}
+ .inner-faq-list summary svg{width:12px;height:12px}
+ .inner-faq-list details p{font-size:8px;line-height:1.45;text-align:left;margin:0;padding:0 10px 9px}
+ .inner-bottom-cta{min-height:96px;padding:20px 8.5vw}
+ .inner-bottom-cta h2{font-size:14px;margin:0}
+ .inner-bottom-cta>a{font-size:9px;padding:8px 12px}
+ .appointment-card .button{background:#244970;border-radius:20px}
+ footer{padding-top:35px}
+ .footer-top .footer-sub-link{display:none}
 }
